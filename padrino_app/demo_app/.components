@@ -1,0 +1,9 @@
+---
+:orm: none
+:test: minitest
+:mock: none
+:script: none
+:renderer: erb
+:stylesheet: none
+:namespace: DemoApp
+:migration_format: number

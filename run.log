@@ -1,0 +1,5 @@
+rbenv: rackup: command not found
+
+The `rackup' command exists in these Ruby versions:
+  3.3.6
+
